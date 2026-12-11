@@ -50,9 +50,9 @@ consistent, and portable plain text. This skill distills
     code blocks may exceed 80 characters; wrap the surrounding text.
 4.  Headings: ATX style, a space after the `#` run, and a blank line before
     and after. Use unique, complete names (for example `Foo summary`, not
-    `Summary` twice). In standalone documents, give deep-linked headings
-    an explicit `<a id="..."></a>` target so edits cannot break inbound
-    links.
+    `Summary` twice). In standalone documents, give every heading an
+    explicit `<a id="..."></a>` target, even where the implicit target
+    would match, so edits cannot break inbound links.
 5.  Lists: bullets use `*` plus three spaces; numbered items use real
     numbers (`1.`, `2.`, `3.` - never lazy `1.` repeated) plus two spaces.
     Indent wrapped text and nested items by four spaces per level.
@@ -65,9 +65,10 @@ consistent, and portable plain text. This skill distills
     demonstration in a longer tilde fence (as in Examples below).
 7.  Links: wrap an informative phrase in the link text; never write "here",
     "link", or the bare URL. Shorten long destinations; use reference
-    links only when the destination is long or repeated, and define them
-    after their first use, just before the next heading (at the end of the
-    document when used in several sections). Strip unnecessary URL
+    links only when the destination is long or repeated (in tables,
+    prefer them to keep cells manageable), and define them after their
+    first use, just before the next heading (at the end of the document
+    when used in several sections). Strip unnecessary URL
     parameters. Avoid `../` relative paths; same-directory links and
     absolute paths are acceptable.
 8.  Prefer Markdown to HTML. Use tables only for uniform, scannable
